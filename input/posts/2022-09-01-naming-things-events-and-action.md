@@ -1,11 +1,11 @@
-&mdash;-
+---
 layout: post
 title: 'Naming Things - Common Actions and Events'
 categories: ['Naming Things', 'Architecture']
 comments: true
 excerpt: "One aspect of making it easier to name things is to settle on some common terms, avoiding confusing synonyms.  In this case common actions and events."
 tags: ['Naming Things', 'Architecture']
-&mdash;-
+---
 In this multi-part series on Naming Things, I dig into the benefits of having a clear understanding of common terms and concepts&mdash;in this case, common actions and events.
 
 What does Deleted mean? Is it the same as Removed or Destroyed? What if you want to support soft delete as well as hard delete?
