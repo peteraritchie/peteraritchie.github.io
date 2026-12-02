@@ -5,8 +5,102 @@
 		<link>http://blog.peterritchie.com/</link>
 		<description>Peter Ritchie</description>
 		<copyright>2026</copyright>
-		<pubDate>Tue, 01 Dec 2026 18:06:10 GMT</pubDate>
-		<lastBuildDate>Tue, 01 Dec 2026 18:06:10 GMT</lastBuildDate>
+		<pubDate>Wed, 02 Dec 2026 15:04:49 GMT</pubDate>
+		<lastBuildDate>Wed, 02 Dec 2026 15:04:49 GMT</lastBuildDate>
+		<item>
+			<title>Things That Caught My Attention Last Week - November 30</title>
+			<link>http://blog.peterritchie.com/posts/things-that-caught-my-attention-last-week-november-30-2026</link>
+			<description>&lt;p&gt;&lt;img src="../assets/caught-i.png" class="img-fluid" alt="caught-my-i"&gt;&lt;/p&gt;</description>
+			<guid>http://blog.peterritchie.com/posts/things-that-caught-my-attention-last-week-november-30-2026</guid>
+			<pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+			<content:encoded>&lt;p&gt;&lt;img src="../assets/caught-i.png" class="img-fluid" alt="caught-my-i" /&gt;&lt;/p&gt;
+&lt;h2 id="security"&gt;Security&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://www.mitchelsellers.com/blog/article/moving-off-windows-server-2016-take-your-data-protection-keys-with-you?utm_source=blog.peterritchie.com"&gt;Moving Off Windows Server 2016? Take Your Data Protection Keys With You&lt;/a&gt; by Mitchel Sellers&lt;/p&gt;
+&lt;!--## Open-source
+
+ --&gt;
+&lt;h2 id="software-architecture"&gt;Software Architecture&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://codeopinion.com/event-driven-architecture-coupling/?utm_source=blog.peterritchie.com"&gt;Event Driven Architecture Doesn't Eliminate Coupling&lt;/a&gt; by Derek Comartin&lt;/p&gt;
+&lt;p&gt;&lt;a href="http://blogs.newardassociates.com/blog/2026/book-review-software-architecture-made-simple.html?utm_source=blog.peterritchie.com"&gt;Book Review: Software Architecture Made Simple&lt;/a&gt; by Ted Neward&lt;/p&gt;
+&lt;p&gt;&lt;a href="http://blogs.newardassociates.com/blog/2026/book-review-architecting-at-scale.html?utm_source=blog.peterritchie.com"&gt;Book Review: Architecting at Scale&lt;/a&gt; by Ted Neward&lt;/p&gt;
+&lt;!-- ## GitHib
+
+## Presenting
+
+--&gt;
+&lt;h2 id="net"&gt;.NET&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/ogY6a58NM3Q?utm_source=blog.peterritchie.com"&gt;Faster navigation with Code and Feature Search  #visualstudio #visualstudiotips (video)&lt;/a&gt; by Microsoft Visual Studio&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/XzvpUK-42E0?utm_source=blog.peterritchie.com"&gt;🚀 Launching from Visual Studio with the right config is as easy as configuring a launch profile! (video)&lt;/a&gt; by Microsoft Visual Studio&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=ZVGQNK5T3Tw?utm_source=blog.peterritchie.com"&gt;.NET 11 for .NET Devs - The Other Stuff - Episode 4 - Async Validation (video)&lt;/a&gt; by NimblePros&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.meziantou.net/adding-custom-opentelemetry-spans-so-an-ai-agent-can-see-inside-a-request.htm?utm_source=blog.peterritchie.com"&gt;Adding custom OpenTelemetry spans so an AI agent can see inside a request&lt;/a&gt; by Gérald Barré&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=67XOUQyJaKE?utm_source=blog.peterritchie.com"&gt;The Carrier Is Down: Stop Consuming, Don't Dead-Letter | CritterWatch in Practice #4 (video)&lt;/a&gt; by JasperFx Software&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=cyOlPNcoSnc?utm_source=blog.peterritchie.com"&gt;Critter Watch 1.0 Launch! (video)&lt;/a&gt; by JasperFx Software&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.meziantou.net/diagnosing-latency-under-load-from-aspire-metrics-with-an-ai-agent.htm?utm_source=blog.peterritchie.com"&gt;Diagnosing latency under load from Aspire metrics with an AI agent&lt;/a&gt; by Gérald Barré&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://jeremydmiller.com/2026/11/25/thankful-that-jasperfx-is-still-flying/?utm_source=blog.peterritchie.com"&gt;Thankful that JasperFx is still flying&lt;/a&gt; by Jeremy D. Miller&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://devblogs.microsoft.com/dotnet/document-extraction-dotnet-preview/?utm_source=blog.peterritchie.com"&gt;Introducing DocumentExtractionClient (preview): Extract documents in .NET&lt;/a&gt; by .NET Team&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.meziantou.net/following-a-slow-request-across-services-with-aspire-and-an-ai-agent.htm?utm_source=blog.peterritchie.com"&gt;Following a slow request across services with Aspire and an AI agent&lt;/a&gt; by Gérald Barré&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://devblogs.microsoft.com/visualstudio/visual-studio-november-update-faster-workflows-better-reviews/?utm_source=blog.peterritchie.com"&gt;Visual Studio November Update&lt;/a&gt; by Visual Studio Blog&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://andrewlock.net/invariant-culture-string-interpolation-with-interpolatedstringhandler/?utm_source=blog.peterritchie.com"&gt;Invariant culture string interpolation with [InterpolatedStringHandler]&lt;/a&gt; by Andrew Lock&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://devblogs.microsoft.com/visualstudio/beyond-the-prompt-discovering-trusted-technical-perspectives-with-your-visual-studio-subscription/?utm_source=blog.peterritchie.com"&gt;Beyond the prompt: Discovering trusted technical perspectives with your Visual Studio subscription&lt;/a&gt; by Visual Studio Blog&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=6rZ3r7f2Gf4?utm_source=blog.peterritchie.com"&gt;.NET Data Community Standup: EF 11 release celebration 🎉 (video)&lt;/a&gt; by dotnet&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://blog.nimblepros.com/blogs/aspire-17/?utm_source=blog.peterritchie.com"&gt;What's New in Aspire 17&lt;/a&gt; by Barret Blake&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://woodruff.dev/blog/the-plan-you-pasted-isnt-the-plan-your-app-ran/?utm_source=blog.peterritchie.com"&gt;The Plan You Pasted Isn’t the Plan Your App Ran &lt;/a&gt; by Chris Woody Woodruff&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=Sj6tz0lZNm8?utm_source=blog.peterritchie.com"&gt;Rethinking Microservices with Orleans (video)&lt;/a&gt; by dotnet&lt;/p&gt;
+&lt;!-- ## Conferences and Speaking
+--&gt;
+&lt;h2 id="domain-driven-design-cqrs"&gt;Domain Driven Design, CQRS&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://www.michael-ploed.com/blog/finding-useful-boundaries?utm_source=blog.peterritchie.com"&gt;Finding Useful Boundaries&lt;/a&gt; by Michael Plöd&lt;/p&gt;
+&lt;!--## DevOps
+
+## Software Design
+
+## Mobile
+
+## Agile/Work Life
+
+## Project Management/Administration
+
+## REST/APIs
+
+ --&gt;
+&lt;h2 id="azure"&gt;Azure&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://devblogs.microsoft.com/cosmosdb/all-or-nothing-distributed-transactions-in-azure-cosmos-db/?utm_source=blog.peterritchie.com"&gt;All or nothing: distributed transactions in Azure Cosmos DB - Azure Cosmos DB Blog&lt;/a&gt; by Azure Cosmos DB Blog&lt;/p&gt;
+&lt;h2 id="software-development"&gt;Software Development&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://ardalis.com/developer-docs-deserve-their-own-folder/?utm_source=blog.peterritchie.com"&gt;Developer Docs Deserve Their Own Folder - Ardalis (Steve Smith)&lt;/a&gt; by Steve Smith&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://blog.ploeh.dk/2026/11/23/quickcheck-property-monotonicity-in-items/?utm_source=blog.peterritchie.com"&gt;QuickCheck property: Monotonicity in items&lt;/a&gt; by Mark Seemann&lt;/p&gt;
+&lt;!-- ## Windows
+--&gt;
+&lt;h2 id="ai"&gt;AI&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=iW8zZdKLw2w?utm_source=blog.peterritchie.com"&gt;Gaines Kergosien on AI Governance, Security, and Adoption Challenges [EPISODE 926] (video)&lt;/a&gt; by Technology and Friends&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=u94ICpZtSLI?utm_source=blog.peterritchie.com"&gt;Michael Collier on Durable Agents [EPISODE 924] (video)&lt;/a&gt; by Technology and Friends&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.mostlylucid.net/blog/show-me-what-you-got-part7-learning-what-to-offer?utm_source=blog.peterritchie.com"&gt;SHOW ME WHAT YOU GOT (Part 7): Making It Pay (From Packing to ERP) (English)&lt;/a&gt; by Scott Galloway&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.mostlylucid.net/blog/show-me-what-you-got-part6-learning-to-learn?utm_source=blog.peterritchie.com"&gt;SHOW ME WHAT YOU GOT (Part 6): Recursive Self-Improvement from the Ground Up (English)&lt;/a&gt; by Scott Galloway&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://milanjovanovic.tech/blog/claude-code-sandbox-vps?utm_source=blog.peterritchie.com"&gt;Run Claude Code on a VPS in a Sandboxed Dev Container&lt;/a&gt; by Milan Jovanović&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.meziantou.net/running-tests-on-a-windows-machine-over-ssh-with-an-ai-agent.htm?utm_source=blog.peterritchie.com"&gt;Running tests on a Windows machine over SSH with an AI agent&lt;/a&gt; by Gérald Barré&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=K0resaLrTJo?utm_source=blog.peterritchie.com"&gt;Matthew Renze on Best Practices When Working With AI Agents [EPISODE 930] (video)&lt;/a&gt; by Technology and Friends&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://blog.nimblepros.com/blogs/webmcp-tools-for-browser-agents/?utm_source=blog.peterritchie.com"&gt;WebMCP - Giving Browser Agents Tools Without an MCP Server&lt;/a&gt; by Sarah Dutkiewicz&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://blog.lhotka.net/2026/11/25/Trying-Out-Claude-Duet?utm_source=blog.peterritchie.com"&gt;Trying Out Claude Duet&lt;/a&gt; by Rockford Lhotka&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=yNgXwFvzU2Q?utm_source=blog.peterritchie.com"&gt;Beyond the Prompt: Ethical UX Patterns and Cloud Architectures for Human Dignity (video)&lt;/a&gt; by NimblePros&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.meziantou.net/finding-slow-requests-with-aspire-and-an-ai-agent.htm?utm_source=blog.peterritchie.com"&gt;Finding slow requests with Aspire and an AI agent&lt;/a&gt; by Gérald Barré&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://blog.nimblepros.com/blogs/using-nimblepros-agent-skills/?utm_source=blog.peterritchie.com"&gt;Teach Your AI Agent to Read This Blog with Agent Skills&lt;/a&gt; by Sarah Dutkiewicz&lt;/p&gt;
+&lt;!--## Online Tools
+
+## Databases
+
+## Computing
+
+## Podcasts
+
+## Other Link Collections
+
+## Community
+--&gt;
+&lt;h2 id="technology"&gt;Technology&lt;/h2&gt;
+&lt;p&gt;&lt;a href="http://blogs.newardassociates.com/blog/2026/titit-on-mr-huang-and-blindness.html?utm_source=blog.peterritchie.com"&gt;Things I Think I Think... On Mr Huang and Self-Imposed Blindness&lt;/a&gt; by Ted Neward&lt;/p&gt;
+&lt;h2 id="career-and-work-life"&gt;Career and Work Life&lt;/h2&gt;
+&lt;p&gt;&lt;a href="http://blogs.newardassociates.com/blog/2026/exploring-solopreneurship.html?utm_source=blog.peterritchie.com"&gt;Exploring Digital Solopreneurship&lt;/a&gt; by Ted Neward&lt;/p&gt;
+</content:encoded>
+		</item>
 		<item>
 			<title>Things That Caught My Attention Last Week - November 23</title>
 			<link>http://blog.peterritchie.com/posts/things-that-caught-my-attention-last-week-november-23-2026</link>
@@ -1472,82 +1566,6 @@
 &lt;h2 id="ai"&gt;AI&lt;/h2&gt;
 &lt;p&gt;&lt;a href="https://github.blog/news-insights/company-news/github-copilot-individual-plans-introducing-flex-allotments-in-pro-and-pro-and-a-new-max-plan/?utm_source=blog.peterritchie.com"&gt;GitHub Copilot individual plans: Introducing flex allotments in Pro and Pro+, and a new Max plan&lt;/a&gt; by Joe Binder&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://github.blog/ai-and-ml/github-copilot/dungeons-desktops-building-a-procedurally-generated-roguelike-with-github-copilot-cli/?utm_source=blog.peterritchie.com"&gt;Dungeons &amp;amp; Desktops: Building a procedurally generated roguelike with GitHub Copilot CLI&lt;/a&gt; by Lee Reilly&lt;/p&gt;
-&lt;!-- ## Social Media
-
-## Online Tools
-
-## Databases
-
-## Cloud
-
-## Computing
-
-## Podcasts
-
-## Other Link Collections
-
---&gt;
-</content:encoded>
-		</item>
-		<item>
-			<title>Things That Caught My Attention Last Week - May 10</title>
-			<link>http://blog.peterritchie.com/posts/things-that-caught-my-attention-last-week-may-10</link>
-			<description>&lt;p&gt;&lt;img src="../assets/caught-i.png" class="img-fluid" alt="caught-my-i"&gt;&lt;/p&gt;</description>
-			<guid>http://blog.peterritchie.com/posts/things-that-caught-my-attention-last-week-may-10</guid>
-			<pubDate>Fri, 15 May 2026 00:00:00 GMT</pubDate>
-			<content:encoded>&lt;p&gt;&lt;img src="../assets/caught-i.png" class="img-fluid" alt="caught-my-i" /&gt;&lt;/p&gt;
-&lt;!-- ## Security
- --&gt;
-&lt;h2 id="open-source"&gt;Open-source&lt;/h2&gt;
-&lt;p&gt;&lt;a href="https://github.blog/developer-skills/github/github-for-beginners-getting-started-with-oss-contributions/?utm_source=blog.peterritchie.com"&gt;GitHub for Beginners: Getting started with OSS contributions&lt;/a&gt; by Kedasha Kerr&lt;/p&gt;
-&lt;!-- ## Domain-Driven Design, CQRS
---&gt;
-&lt;h2 id="software-architecture"&gt;Software Architecture&lt;/h2&gt;
-&lt;p&gt;&lt;a href="https://www.architecture-weekly.com/p/dont-overestimate-domain-expertise?utm_source=blog.peterritchie.com"&gt;Don't overestimate domain expertise&lt;/a&gt; by Oskar Dudycz&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://codeopinion.com/debugging-event-driven-systems-5-problems-teams-create/?utm_source=blog.peterritchie.com"&gt;Debugging Event-Driven Systems: 5 Problems Teams Create&lt;/a&gt; by Derek Comartin&lt;/p&gt;
-&lt;!--## GitHib
-
-## Presenting
- --&gt;
-&lt;h2 id="net"&gt;.NET&lt;/h2&gt;
-&lt;p&gt;&lt;a href="https://www.meziantou.net/propagating-opentelemetry-context-in-dotnet.htm?utm_medium=social&amp;amp;utm_source=syndication?utm_source=blog.peterritchie.com"&gt;Propagating OpenTelemetry context in .NET&lt;/a&gt; by Gérald Barré&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://www.milanjovanovic.tech/blog/api-versioning-should-be-your-last-resort?utm_source=blog.peterritchie.com"&gt;API Versioning Should Be Your Last Resort&lt;/a&gt; by Milan Jovanović&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://blog.wildermuth.com/2026/05/07/pluralsight-course-updates/?utm_source=blog.peterritchie.com"&gt;I've Been Busy Updating My Pluralsight Courses&lt;/a&gt; by Shawn Wildemuth&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://jeremydmiller.com/2026/05/05/wolverine-middleware-and-some-random-observations/?utm_source=blog.peterritchie.com"&gt;Wolverine Middleware and Some Random Observations&lt;/a&gt; by Jeremy D. Miller&lt;/p&gt;
-&lt;!-- ## Conferences and Speaking
-
-## Domain Driven Design
-
-## DevOps
-
-## Software Design
-
-## Mobile
-
-## Agile/Work Life
-
-## Project Management/Administration
-
- --&gt;
-&lt;h2 id="restapis"&gt;REST/APIs&lt;/h2&gt;
-&lt;p&gt;&lt;a href="https://apievangelist.com/blog/2026/05/11/83-of-the-fortune-100-have-a-developer-or-api-portal/?utm_source=blog.peterritchie.com"&gt;83 of the Fortune 100 Have a Developer or API Portal&lt;/a&gt; by Kin Lane&lt;/p&gt;
-&lt;h2 id="azure"&gt;Azure&lt;/h2&gt;
-&lt;p&gt;&lt;a href="https://devblogs.microsoft.com/azure-sdk/azd-curity-least-privilege-ai-agents/?utm_source=blog.peterritchie.com"&gt;Least privilege AI agents: A new azd template from Curity and Microsoft&lt;/a&gt; by Kristen Womack&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://devblogs.microsoft.com/cosmosdb/scalable-ai-with-azure-cosmos-db-bringing-generative-ai-to-enterprise-scale-with-super-insight-by-avasoft/?utm_source=blog.peterritchie.com"&gt;Generative AI in Document Processing with Azure&lt;/a&gt; by Manish Sharma&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://devblogs.microsoft.com/cosmosdb/azure-cosmos-db-shell-public-preview-ai-mcp-cli/?utm_source=blog.peterritchie.com"&gt;Azure Cosmos DB Shell Public Preview: AI-Powered CLI&lt;/a&gt; by Sajeetharan Sinnathurai&lt;/p&gt;
-&lt;h2 id="software-development"&gt;Software Development&lt;/h2&gt;
-&lt;p&gt;&lt;a href="https://github.blog/news-insights/policy-news-and-insights/why-age-assurance-laws-matter-for-developers/?utm_source=blog.peterritchie.com"&gt;Why age assurance laws matter for developers&lt;/a&gt; by Margaret Tucker&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://www.poppastring.com/blog/what-we-lost-the-last-time-code-got-cheap?utm_source=blog.peterritchie.com"&gt;What We Lost the Last Time Code Got Cheap&lt;/a&gt; by Mark Downie&lt;/p&gt;
-&lt;!-- ## Windows
- --&gt;
-&lt;h2 id="ai"&gt;AI&lt;/h2&gt;
-&lt;p&gt;&lt;a href="https://mamund.substack.com/p/the-cost-of-always-having-the-answer?utm_source=blog.peterritchie.com"&gt;The cost of always having the answer&lt;/a&gt; by Mike Amundsen&lt;/p&gt;
-&lt;p&gt;&lt;a href="http://blogs.newardassociates.com/blog/2026/titit-agents-as-ides.html?utm_source=blog.peterritchie.com"&gt;Things I Think I Think... about Coding Agents and IDEs&lt;/a&gt; by Ted Neward&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://github.blog/ai-and-ml/github-copilot/improving-token-efficiency-in-github-agentic-workflows/?utm_source=blog.peterritchie.com"&gt;Improving token efficiency in GitHub Agentic Workflows&lt;/a&gt; by Landon Cox, Mara Kiefer&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://github.blog/ai-and-ml/generative-ai/agent-pull-requests-are-everywhere-heres-how-to-review-them/?utm_source=blog.peterritchie.com"&gt;Agent pull requests are everywhere. Here's how to review them.&lt;/a&gt; by Andrea Griffiths&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://devblogs.microsoft.com/dotnet/copilot-studio-dotnet-10-migration/?utm_source=blog.peterritchie.com"&gt;Copilot Studio gets faster with .NET 10 on WebAssembly&lt;/a&gt; by Daniel Roth&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://apievangelist.com/blog/2026/05/07/seeing-mcp/?utm_source=blog.peterritchie.com"&gt;Seeing MCP&lt;/a&gt; by Kin Lane&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://github.blog/ai-and-ml/generative-ai/validating-agentic-behavior-when-correct-isnt-deterministic/?utm_source=blog.peterritchie.com"&gt;Validating agentic behavior when “correct” isn’t deterministic&lt;/a&gt; by Gaurav Mittal, Reshabh Kumar Sharma&lt;/p&gt;
 &lt;!-- ## Social Media
 
 ## Online Tools
