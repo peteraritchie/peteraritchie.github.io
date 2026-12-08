@@ -5,8 +5,97 @@
 		<link>http://blog.peterritchie.com/</link>
 		<description>Peter Ritchie</description>
 		<copyright>2026</copyright>
-		<pubDate>Wed, 02 Dec 2026 15:04:49 GMT</pubDate>
-		<lastBuildDate>Wed, 02 Dec 2026 15:04:49 GMT</lastBuildDate>
+		<pubDate>Tue, 08 Dec 2026 15:33:09 GMT</pubDate>
+		<lastBuildDate>Tue, 08 Dec 2026 15:33:09 GMT</lastBuildDate>
+		<item>
+			<title>Things That Caught My Attention Last Week - December 7</title>
+			<link>http://blog.peterritchie.com/posts/things-that-caught-my-attention-last-week-december-06-2026</link>
+			<description>&lt;p&gt;&lt;img src="../assets/caught-i.png" class="img-fluid" alt="caught-my-i"&gt;&lt;/p&gt;</description>
+			<guid>http://blog.peterritchie.com/posts/things-that-caught-my-attention-last-week-december-06-2026</guid>
+			<pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+			<content:encoded>&lt;p&gt;&lt;img src="../assets/caught-i.png" class="img-fluid" alt="caught-my-i" /&gt;&lt;/p&gt;
+&lt;h2 id="security"&gt;Security&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/?utm_source=blog.peterritchie.com"&gt;Private vulnerability reporting is reshaping open source security on GitHub&lt;/a&gt; by The GitHub Blog&lt;/p&gt;
+&lt;!--## Open-source
+
+ --&gt;
+&lt;h2 id="software-architecture"&gt;Software Architecture&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://milanjovanovic.tech/blog/where-to-draw-module-boundaries?utm_source=blog.peterritchie.com"&gt;When to Merge Two Modules in a Modular Monolith: Three Checks&lt;/a&gt; by Milan Jovanović&lt;/p&gt;
+&lt;!-- ## GitHib
+
+## Presenting
+
+--&gt;
+&lt;h2 id="net"&gt;.NET&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=PiSD-VF4Uzk?utm_source=blog.peterritchie.com"&gt;Breaking Changes in .NET 11 (video)&lt;/a&gt; by IAmTimCorey&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=lVND27vwtZo?utm_source=blog.peterritchie.com"&gt;Build locally with the Azure SQL Database container (video)&lt;/a&gt; by Microsoft Azure Developers&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://dev.to/karenpayneoregon/dive-into-learning-c-part-1-1fh2?utm_source=blog.peterritchie.com"&gt;Dive into learning C# part 1&lt;/a&gt; by Karen Payne&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://blog.nimblepros.com/blogs/whats-behind-the-door-an-advent-calendar-in-csharp-15/?utm_source=blog.peterritchie.com"&gt;What's Behind the Door? An Advent Calendar in C# 15&lt;/a&gt; by Sarah Dutkiewicz&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://sadukie.com/2026/12/05/csadvent-carol-medley.html?utm_source=blog.peterritchie.com"&gt;C# Advent 2026 - A C# 15 Carol Medley&lt;/a&gt; by Sarah Dutkiewicz&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=cGLAy2BS5kQ?utm_source=blog.peterritchie.com"&gt;Event Modeling the Critter Stack Way (video)&lt;/a&gt; by JasperFx Software&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.meziantou.net/generating-qr-codes-and-barcodes-in-dotnet.htm?utm_source=blog.peterritchie.com"&gt;Generating QR codes and barcodes in .NET&lt;/a&gt; by Gérald Barré&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.meziantou.net/rotating-skewing-and-filtering-images.htm?utm_source=blog.peterritchie.com"&gt;Rotating, skewing, and filtering images&lt;/a&gt; by Gérald Barré&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=_h889a1riq8?utm_source=blog.peterritchie.com"&gt;LINQ Finally Has Full Outer Joins (.NET 11 FullJoin) (video)&lt;/a&gt; by NimblePros&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.meziantou.net/exploring-meziantou-framework-drawing-shapes-and-text-on-images.htm?utm_source=blog.peterritchie.com"&gt;Drawing shapes and text on images&lt;/a&gt; by Gérald Barré&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://devblogs.microsoft.com/visualstudio/customize-visual-studio-with-our-latest-settings-updates/?utm_source=blog.peterritchie.com"&gt;Customize Visual Studio with our latest settings updates!&lt;/a&gt; by Visual Studio Blog&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.mitchelsellers.com/blog/article/zip-files-in-memory-done-right-streaming-downloads-and-safe-uploads-in-asp-net-core?utm_source=blog.peterritchie.com"&gt;Zip Files in Memory, Done Right: Streaming Downloads and Safe Uploads in ASP.NET Core&lt;/a&gt; by Mitchel Sellers&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.meziantou.net/exploring-meziantou-framework-reading-converting-and-resizing-images.htm?utm_source=blog.peterritchie.com"&gt;Reading, converting, and resizing images&lt;/a&gt; by Gérald Barré&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://woodruff.dev/blog/beyond-boundaries-is-being-rebuilt-for-net-11-and-c-15/?utm_source=blog.peterritchie.com"&gt;Beyond Boundaries Is Being Rebuilt for .NET 11 and C# 15&lt;/a&gt; by Chris Woody Woodruff&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.meziantou.net/exploring-meziantou-framework-image-processing-in-dotnet-without-native-dependencies.htm?utm_source=blog.peterritchie.com"&gt;Image processing in .NET without native dependencies&lt;/a&gt; by Gérald Barré&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://devblogs.microsoft.com/visualstudio/a-new-compatibility-model-for-visual-studio-extensions/?utm_source=blog.peterritchie.com"&gt;Build for What’s Next: A New Compatibility Model for Visual Studio Extensions&lt;/a&gt; by Visual Studio Blog&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=VVFzBTXlaFY?utm_source=blog.peterritchie.com"&gt;Custom window layouts in Visual Studio (video)&lt;/a&gt; by Mads Kristensen&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.youtube.com/shorts/TXGvFw_GmKI?utm_source=blog.peterritchie.com"&gt;Find the Code That's Actually Slowing You Down  #visualstudio #vslive #programming (video)&lt;/a&gt; by Microsoft Visual Studio&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://woodruff.dev/blog/dear-santa-one-table-three-shapes-of-data-in-ef-core-10/?utm_source=blog.peterritchie.com"&gt;Dear Santa: One Table, Three Shapes of Data in EF Core 10&lt;/a&gt; by Chris Woody Woodruff&lt;/p&gt;
+&lt;!-- ## Conferences and Speaking
+--&gt;
+&lt;h2 id="domain-driven-design-cqrs"&gt;Domain Driven Design, CQRS&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://ardalis.com/10-techniques-to-improve-your-domain-models/?utm_source=blog.peterritchie.com"&gt;10 Techniques to Improve Your Domain Models&lt;/a&gt; by Steve Smith&lt;/p&gt;
+&lt;!--## DevOps
+
+## Software Design
+
+## Mobile
+
+ --&gt;
+&lt;h2 id="agilework-life"&gt;Agile/Work Life&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://driventodevelop.com/2026/12/03/make-it-better-is-not-a-brief/?utm_source=blog.peterritchie.com"&gt;Make It Better Is Not a Brief&lt;/a&gt; by David O'Hara&lt;/p&gt;
+&lt;!--## Project Management/Administration
+
+ --&gt;
+&lt;h2 id="restapis"&gt;REST/APIs&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://apisyouwonthate.com/blog/openlint-now-protecting-api-governance-teams-from-slop-grenades/?utm_source=blog.peterritchie.com"&gt;OpenLint now protects API Governance teams from Slop Grenades&lt;/a&gt; by Phil Sturgeon&lt;/p&gt;
+&lt;h2 id="azure"&gt;Azure&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=ae2nDz5UJCA?utm_source=blog.peterritchie.com"&gt;Magnus Mårtensson on Governing and Operating Azure with AI [EPISODE 935] (video)&lt;/a&gt; by Technology and Friends&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://devblogs.microsoft.com/azure-sdk/azure-sdk-release-november-2026/?utm_source=blog.peterritchie.com"&gt;Azure SDK Release (November 2026)&lt;/a&gt; by Azure SDK Blog&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://devblogs.microsoft.com/azure-sdk/azure-developer-cli-azd-november-2026/?utm_source=blog.peterritchie.com"&gt;Everything released in November 2026 for Azure Developer CLI&lt;/a&gt; by Azure SDK Blog&lt;/p&gt;
+&lt;h2 id="software-development"&gt;Software Development&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://cassidoo.co/post/git-rerere/?utm_source=blog.peterritchie.com"&gt;Rerere in Git&lt;/a&gt; by Cassidy Williams&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://marybranscombe.leaflet.pub/3n3kq5p4ngc2h?utm_source=blog.peterritchie.com"&gt;Rise of the local cloud: can LocalStack double developer productivity?&lt;/a&gt; by Mary Branscombe&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/?utm_source=blog.peterritchie.com"&gt;More agents, fewer blind spots: Inside GitHub Copilot code review&lt;/a&gt; by The GitHub Blog&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://blog.ploeh.dk/2026/11/30/a-sandwich-with-extra-data/?utm_source=blog.peterritchie.com"&gt;A sandwich with extra data&lt;/a&gt; by Mark Seemann&lt;/p&gt;
+&lt;!-- ## Windows
+--&gt;
+&lt;h2 id="ai"&gt;AI&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://barretblake.dev/posts/development/2026/12/ai-agent-ran-my-side-project/?utm_source=blog.peterritchie.com"&gt;What I Learned Letting AI Agents Run My Side Project for a Month&lt;/a&gt; by Barret Blake&lt;/p&gt;
+&lt;!--## Online Tools
+
+## Databases
+
+## Computing
+
+## Podcasts
+
+## Other Link Collections
+
+## Community
+
+## Technology
+
+--&gt;
+&lt;h2 id="career-and-work-life"&gt;Career and Work Life&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://www.josephguadagno.net/2026/11/30/what-building-morespeakers-taught-me-about-leadership?utm_source=blog.peterritchie.com"&gt;What Building MoreSpeakers Taught Me About Leadership&lt;/a&gt; by Joseph Guadagno&lt;/p&gt;
+</content:encoded>
+		</item>
 		<item>
 			<title>Things That Caught My Attention Last Week - November 30</title>
 			<link>http://blog.peterritchie.com/posts/things-that-caught-my-attention-last-week-november-30-2026</link>
@@ -1492,86 +1581,6 @@
 &lt;h2 id="databases"&gt;Databases&lt;/h2&gt;
 &lt;p&gt;&lt;a href="https://www.architecture-weekly.com/p/how-soon-is-now-in-postgresql?utm_source=blog.peterritchie.com"&gt;How soon is now in PostgreSQL?&lt;/a&gt; by Oskar Dudycz&lt;/p&gt;
 &lt;!--
-## Cloud
-
-## Computing
-
-## Podcasts
-
-## Other Link Collections
-
---&gt;
-</content:encoded>
-		</item>
-		<item>
-			<title>Things That Caught My Attention Last Week - May 17</title>
-			<link>http://blog.peterritchie.com/posts/things-that-caught-my-attention-last-week-may-17</link>
-			<description>&lt;p&gt;&lt;img src="../assets/caught-i.png" class="img-fluid" alt="caught-my-i"&gt;&lt;/p&gt;</description>
-			<guid>http://blog.peterritchie.com/posts/things-that-caught-my-attention-last-week-may-17</guid>
-			<pubDate>Wed, 20 May 2026 00:00:00 GMT</pubDate>
-			<content:encoded>&lt;p&gt;&lt;img src="../assets/caught-i.png" class="img-fluid" alt="caught-my-i" /&gt;&lt;/p&gt;
-&lt;!-- ## Security
- --&gt;
-&lt;h2 id="open-source"&gt;Open-source&lt;/h2&gt;
-&lt;p&gt;&lt;a href="https://github.blog/security/raising-the-bar-quality-shared-responsibility-and-the-future-of-githubs-bug-bounty-program/?utm_source=blog.peterritchie.com"&gt;Raising the bar: Quality, shared responsibility, and the future of GitHub's bug bounty program&lt;/a&gt; by Jarom Brown&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://github.blog/news-insights/company-news/github-availability-report-april-2026/?utm_source=blog.peterritchie.com"&gt;GitHub availability report: April 2026&lt;/a&gt; by Jakub Oleksy&lt;/p&gt;
-&lt;!-- ## Domain-Driven Design, CQRS
---&gt;
-&lt;h2 id="software-architecture"&gt;Software Architecture&lt;/h2&gt;
-&lt;p&gt;&lt;a href="https://www.architecture-weekly.com/p/on-mashing-up-modelling-techniques?utm_source=blog.peterritchie.com"&gt;On mashing up modelling techniques for fun and profit&lt;/a&gt; by Oskar Dudycz&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://github.blog/engineering/architecture-optimization/from-latency-to-instant-modernizing-github-issues-navigation-performance/?utm_source=blog.peterritchie.com"&gt;From latency to instant: Modernizing GitHub Issues navigation performance&lt;/a&gt; by Alexander Lelidis&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://codeopinion.com/why-sagas-feel-broken/?utm_source=blog.peterritchie.com"&gt;Why Sagas Feel Broken&lt;/a&gt; by Derek Comartin&lt;/p&gt;
-&lt;!--## GitHib
-
-## Presenting
- --&gt;
-&lt;h2 id="net"&gt;.NET&lt;/h2&gt;
-&lt;p&gt;&lt;a href="https://devblogs.microsoft.com/dotnet/nuget-package-pruning-in-dotnet-10/?utm_source=blog.peterritchie.com"&gt;NuGet Package Pruning: Cleaner Dependencies and Actionable Vulnerability Reports&lt;/a&gt; by Nikolche Kolev&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://www.meziantou.net/blazor-how-to-set-a-base-component-for-all-razor-components-using-viewstart-razo.htm?utm_medium=social&amp;amp;utm_source=syndication?utm_source=blog.peterritchie.com"&gt;Blazor - How to set a base component for all Razor components&lt;/a&gt; by Gérald Barré&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://dev.to/karenpayneoregon/asp-net-core-bootstrap-toast-570?utm_source=blog.peterritchie.com"&gt;ASP .NET Core Bootstrap toast&lt;/a&gt; by Karen Payne&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://www.milanjovanovic.tech/blog/when-your-use-case-half-succeeds-designing-for-partial-failure-in-dotnet?utm_source=blog.peterritchie.com"&gt;When Your Use Case Half-Succeeds: Designing for Partial Failure in .NET&lt;/a&gt; by Milan Jovanović&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://andrewlock.net/exploring-the-dotnet-11-preview-1-running-background-tasks-in-blazor-with-web-workers/?utm_source=blog.peterritchie.com"&gt;Running background tasks in Blazor with Web Workers&lt;/a&gt; by Andrew Lock&lt;/p&gt;
-&lt;h2 id="conferences-and-speaking"&gt;Conferences and Speaking&lt;/h2&gt;
-&lt;p&gt;&lt;a href="https://barretblake.dev/posts/conferences/2026/05/stir-trek-2026/?utm_source=blog.peterritchie.com"&gt;Stir Trek 2026 - When Logs Tell the Whole Story&lt;/a&gt; by Barret Blake&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://devblogs.microsoft.com/visualstudio/vslive-microsoft-ai-hackathon-2026-send-your-team-home-with-working-code/?utm_source=blog.peterritchie.com"&gt;VSLive! Microsoft AI Hackathon 2026: Send Your Team Home With Working Code&lt;/a&gt; by Jim Harrer&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://devblogs.microsoft.com/dotnet/process-api-improvements-in-dotnet-11/?utm_source=blog.peterritchie.com"&gt;Process API Improvements in .NET 11&lt;/a&gt; by Adam Sitnik&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://jeremydmiller.com/2026/05/13/critter-stack-2026-releases-are-underway/?utm_source=blog.peterritchie.com"&gt;Critter Stack 2026 Releases are Underway&lt;/a&gt; by Jeremy D. Miller&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://devblogs.microsoft.com/dotnet/dotnet-maui-moves-to-coreclr-in-dotnet-11/?utm_source=blog.peterritchie.com"&gt;.NET MAUI Moves to CoreCLR in .NET 11&lt;/a&gt; by David Ortinau&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://devblogs.microsoft.com/visualstudio/agent-skills-in-visual-studio/?utm_source=blog.peterritchie.com"&gt;Agent Skills in Visual Studio: Teach Copilot How Your Team Works&lt;/a&gt; by Simona Liao&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://devblogs.microsoft.com/dotnet/dotnet-11-preview-4/?utm_source=blog.peterritchie.com"&gt;.NET 11 Preview 4 is now available!&lt;/a&gt; by .NET Team&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://devblogs.microsoft.com/dotnet/dotnet-and-dotnet-framework-may-2026-servicing-updates/?utm_source=blog.peterritchie.com"&gt;.NET and .NET Framework May 2026 servicing releases updates&lt;/a&gt; by Rahul Bhandari (MSFT)&lt;/p&gt;
-&lt;!-- ## Domain Driven Design
-
-## DevOps
-
-## Software Design
-
-## Mobile
-
-## Agile/Work Life
-
-## Project Management/Administration
-
- --&gt;
-&lt;h2 id="restapis"&gt;REST/APIs&lt;/h2&gt;
-&lt;p&gt;&lt;a href="https://apisyouwonthate.com/blog/fastifys-openapi-plugins-which-are-best/?utm_source=blog.peterritchie.com"&gt;Which of Fastify's many OpenAPI plugins are the best?&lt;/a&gt; by Phil Sturgeon&lt;/p&gt;
-&lt;h2 id="azure"&gt;Azure&lt;/h2&gt;
-&lt;p&gt;&lt;a href="https://devblogs.microsoft.com/azure-sdk/exponential-backoff-circuit-breaker-azure-functions/?utm_source=blog.peterritchie.com"&gt;Exponential backoff and circuit breaker for Service Bus-triggered Azure Functions&lt;/a&gt; by Swapnil Nagar&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://devblogs.microsoft.com/devops/may-patches-for-azure-devops-server-3/?utm_source=blog.peterritchie.com"&gt;May Patches for Azure DevOps Server&lt;/a&gt; by Gloridel Morales&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://devblogs.microsoft.com/azure-sdk/from-beta-to-stable-announcing-the-azure-sdk-for-rust-ga/?utm_source=blog.peterritchie.com"&gt;From beta to stable: Announcing the Azure SDK for Rust 🎉🦀&lt;/a&gt; by Ronnie Geraghty&lt;/p&gt;
-&lt;h2 id="software-development"&gt;Software Development&lt;/h2&gt;
-&lt;p&gt;&lt;a href="https://github.blog/news-insights/product-news/take-your-local-github-sessions-anywhere/?utm_source=blog.peterritchie.com"&gt;Take your local GitHub sessions anywhere&lt;/a&gt; by Candy Ho, Ellie Bennett&lt;/p&gt;
-&lt;!-- ## Windows
- --&gt;
-&lt;h2 id="ai"&gt;AI&lt;/h2&gt;
-&lt;p&gt;&lt;a href="https://github.blog/news-insights/company-news/github-copilot-individual-plans-introducing-flex-allotments-in-pro-and-pro-and-a-new-max-plan/?utm_source=blog.peterritchie.com"&gt;GitHub Copilot individual plans: Introducing flex allotments in Pro and Pro+, and a new Max plan&lt;/a&gt; by Joe Binder&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://github.blog/ai-and-ml/github-copilot/dungeons-desktops-building-a-procedurally-generated-roguelike-with-github-copilot-cli/?utm_source=blog.peterritchie.com"&gt;Dungeons &amp;amp; Desktops: Building a procedurally generated roguelike with GitHub Copilot CLI&lt;/a&gt; by Lee Reilly&lt;/p&gt;
-&lt;!-- ## Social Media
-
-## Online Tools
-
-## Databases
-
 ## Cloud
 
 ## Computing
